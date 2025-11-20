@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  scroll-behavior: smooth;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: palevioletred;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .box {
+  height: 22vmax;
+  width: 37vmax;
+  background-color: white;
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 2vmax 1vmax;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2vmax;
+  box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+main .box h2 {
+  text-align: center;
+  font-size: 2.3vmax;
+}
+main .box h2 span {
+  color: red;
+}
+main .box .lodbar {
+  height: 1.5vmax;
+  width: 100%;
+  background-color: rgb(238, 237, 237);
+  border-radius: 16px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+main .box .lodbar .lodbarin {
+  height: 100%;
+  width: 0%;
+  background-color: rgb(28, 220, 28);
+  transition: all 2s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+main .box h2 {
+  font-weight: 100;
+}
+main .box button {
+  font-size: 2vmax;
+  border-radius: 15px;
+  padding: 1vmax 3vmax;
+  background-color: rgb(111, 255, 0);
+  position: absolute;
+  border: none;
+  top: 15vmax;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+}
+main .box button:active {
+  scale: 0.99;
+}
